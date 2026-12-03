@@ -1,0 +1,23 @@
+# Python 3.12; versions pinned to the environment used for the reported results.
+# RDKit is pinned because the descriptor count (217) depends on its version.
+
+# Core modelling pipeline (specen_moll/)
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.6.1
+xgboost==3.2.0
+torch==2.5.1          # CPU build used for the reported results
+
+# Chemistry and feature generation (utils/)
+rdkit==2026.3.2
+networkx==3.2.1
+torch-geometric==2.7.0
+joblib==1.4.2
+openpyxl==3.1.2
+umap-learn==0.5.12
+tqdm==4.66.4
+
+# Figures
+matplotlib==3.11.2
+seaborn==0.13.2
