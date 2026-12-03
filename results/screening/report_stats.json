@@ -1,0 +1,77 @@
+{
+  "n_rows": 8872,
+  "n_pos": 1706,
+  "pos_rate": 19.23,
+  "n_in_domain": 7339,
+  "in_domain_rate": 82.72,
+  "n_pos_in_domain": 1608,
+  "n_5of5": 1411,
+  "n_5of5_in_domain": 1092,
+  "n_high_conf": 574,
+  "high_conf_rate": 6.47,
+  "pos_rate_base": {
+    "RF": 24.5,
+    "SVM": 50.16,
+    "XGB": 32.81,
+    "LR": 62.31,
+    "KNN": 62.14
+  },
+  "pos_rate_voting": 47.32,
+  "n_training_in_library": 5,
+  "fifteen_positive": 15,
+  "fifteen_5of5": 15,
+  "fifteen_indomain": 15,
+  "fifteen_high_confidence": 15,
+  "high_conf_top": [
+    {
+      "Compound_CID": 170560590,
+      "Name": "2-(2-fluorophenyl)-1H-pyrrole-3-carbonitrile",
+      "SpecEn_Moll_proba": 1.0
+    },
+    {
+      "Compound_CID": 15010117,
+      "Name": "2-(3,4-difluorophenyl)-1H-pyrrole-3-carbonitrile",
+      "SpecEn_Moll_proba": 0.9999998211860657
+    },
+    {
+      "Compound_CID": 141288953,
+      "Name": "2-(3-fluorophenyl)-1H-pyrrole-3-carbonitrile",
+      "SpecEn_Moll_proba": 0.9999998211860657
+    },
+    {
+      "Compound_CID": 154153876,
+      "Name": "2-[2-[3-(trifluoromethyl)phenyl]-1H-pyrrol-3-yl]acetonitrile",
+      "SpecEn_Moll_proba": 0.9999997019767761
+    },
+    {
+      "Compound_CID": 11630305,
+      "Name": "(Z)-3-(1H-pyrrol-2-yl)-2-[3-(trifluoromethyl)phenyl]prop-2-enenitrile",
+      "SpecEn_Moll_proba": 0.9999992251396179
+    },
+    {
+      "Compound_CID": 142369001,
+      "Name": "1-(Fluoromethyl)-4-nitro-2-(trifluoromethyl)benzene",
+      "SpecEn_Moll_proba": 0.999993622303009
+    },
+    {
+      "Compound_CID": 46311756,
+      "Name": "1-(Difluoromethyl)-4-nitro-2-(trifluoromethyl)benzene",
+      "SpecEn_Moll_proba": 0.9999929666519165
+    },
+    {
+      "Compound_CID": 129319163,
+      "Name": "1-Tert-butyl-4-nitro-2-(trifluoromethyl)benzene",
+      "SpecEn_Moll_proba": 0.9999876022338867
+    },
+    {
+      "Compound_CID": 46311758,
+      "Name": "2-(Difluoromethyl)-4-nitro-1-(trifluoromethyl)benzene",
+      "SpecEn_Moll_proba": 0.9999849200248718
+    },
+    {
+      "Compound_CID": 57002357,
+      "Name": "3-phenyl-2-(trifluoromethyl)-1H-pyrrole",
+      "SpecEn_Moll_proba": 0.9999626278877258
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "n_candidates": 8872,
+  "specen_threshold": 0.75,
+  "positive_rate": {
+    "RF": 0.24504057709648333,
+    "SVM": 0.5015779981965734,
+    "XGB": 0.32811091073038773,
+    "LR": 0.6230838593327321,
+    "KNN": 0.6213931469792606,
+    "Voting": 0.4731740306582507,
+    "SpecEn_Moll": 0.19229035166816952
+  },
+  "n_positive_specen": 1706,
+  "n_in_domain": 7339,
+  "n_positive_in_domain": 1608,
+  "n_unanimous_positive": 1411,
+  "n_unanimous_positive_in_domain": 1092,
+  "n_high_confidence": 574,
+  "ad_cutoff_tanimoto": 0.186,
+  "n_training_compounds_in_library": 5,
+  "fifteen_positive": 15,
+  "fifteen_indomain": 15,
+  "fifteen_5of5": 15,
+  "fifteen_high_confidence": 15
+}
