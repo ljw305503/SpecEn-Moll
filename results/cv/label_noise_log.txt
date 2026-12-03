@@ -1,0 +1,65 @@
+﻿[noise] n=260 active=114
+[noise 0%] starting 50 folds
+python : [Parallel(n_jobs=-1)]: Using backend LokyBackend with 12 concurrent workers.
+所在位置 行:15 字符: 1803
++ ... x2\DMSC\SpecEn-Moll-2"; python label_noise_experiment.py 2>&1 | Tee-O ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([Parallel(n_job...urrent workers.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Parallel(n_jobs=-1)]: Done  38 out of  50 | elapsed: 11.3min remaining:  3.6min
+[Parallel(n_jobs=-1)]: Done  50 out of  50 | elapsed: 12.3min finished
+[noise 0%] done in 736.7s
+
+=== NOISE 0% ===
+  SpecEn-Moll   AUC=0.915±0.015  Acc=0.861  MCC=0.717
+  KNN           AUC=0.907±0.011  Acc=0.840  MCC=0.675
+  RF            AUC=0.904±0.011  Acc=0.825  MCC=0.645
+  SVM           AUC=0.903±0.012  Acc=0.828  MCC=0.649
+  XGB           AUC=0.891±0.010  Acc=0.804  MCC=0.601
+  Voting        AUC=0.875±0.014  Acc=0.836  MCC=0.666
+  LR            AUC=0.867±0.020  Acc=0.828  MCC=0.651
+[noise 5%] starting 50 folds
+[Parallel(n_jobs=-1)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  38 out of  50 | elapsed:  8.7min remaining:  2.7min
+[Parallel(n_jobs=-1)]: Done  50 out of  50 | elapsed:  9.7min finished
+[noise 5%] done in 580.6s
+
+=== NOISE 5% ===
+  SpecEn-Moll   AUC=0.905±0.020  Acc=0.847  MCC=0.683
+  SVM           AUC=0.898±0.015  Acc=0.835  MCC=0.667
+  RF            AUC=0.892±0.017  Acc=0.815  MCC=0.620
+  KNN           AUC=0.892±0.014  Acc=0.829  MCC=0.647
+  Voting        AUC=0.868±0.014  Acc=0.832  MCC=0.656
+  XGB           AUC=0.866±0.016  Acc=0.793  MCC=0.565
+  LR            AUC=0.847±0.017  Acc=0.810  MCC=0.603
+[noise 10%] starting 50 folds
+[Parallel(n_jobs=-1)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  38 out of  50 | elapsed:  9.2min remaining:  2.9min
+[Parallel(n_jobs=-1)]: Done  50 out of  50 | elapsed: 10.2min finished
+[noise 10%] done in 609.7s
+
+=== NOISE 10% ===
+  SVM           AUC=0.898±0.010  Acc=0.827  MCC=0.645
+  SpecEn-Moll   AUC=0.893±0.022  Acc=0.826  MCC=0.620
+  KNN           AUC=0.888±0.016  Acc=0.815  MCC=0.608
+  RF            AUC=0.868±0.019  Acc=0.802  MCC=0.584
+  Voting        AUC=0.862±0.016  Acc=0.821  MCC=0.624
+  XGB           AUC=0.837±0.023  Acc=0.768  MCC=0.498
+  LR            AUC=0.825±0.027  Acc=0.799  MCC=0.575
+[noise 15%] starting 50 folds
+[Parallel(n_jobs=-1)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  38 out of  50 | elapsed:  9.4min remaining:  3.0min
+[Parallel(n_jobs=-1)]: Done  50 out of  50 | elapsed: 10.4min finished
+[noise 15%] done in 625.5s
+
+=== NOISE 15% ===
+  SpecEn-Moll   AUC=0.886±0.024  Acc=0.844  MCC=0.668
+  SVM           AUC=0.879±0.018  Acc=0.831  MCC=0.660
+  RF            AUC=0.870±0.014  Acc=0.796  MCC=0.581
+  KNN           AUC=0.869±0.016  Acc=0.812  MCC=0.602
+  Voting        AUC=0.860±0.017  Acc=0.827  MCC=0.643
+  XGB           AUC=0.829±0.022  Acc=0.771  MCC=0.515
+  LR            AUC=0.810±0.019  Acc=0.784  MCC=0.538
+
+Saved 280 rows to label_noise.csv

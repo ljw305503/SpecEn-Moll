@@ -1,0 +1,38 @@
+{
+  "n_samples": 260,
+  "n_active": 114,
+  "n_descriptors": 217,
+  "n_outer_folds": 50,
+  "n_repeats": 10,
+  "n_splits": 5,
+  "n_seeds_per_gate": 5,
+  "threshold_rule": "balanced-accuracy optimum on inner out-of-fold scores",
+  "bagged_threshold_rule": "accuracy optimum with MCC tie-break on repeat-bagged out-of-fold scores",
+  "bagged_auc": {
+    "RF": 0.908,
+    "SVM": 0.911,
+    "XGB": 0.901,
+    "LR": 0.886,
+    "KNN": 0.923,
+    "Voting": 0.903,
+    "SpecEn-Moll": 0.931
+  },
+  "bagged_accuracy": {
+    "RF": 0.838,
+    "SVM": 0.819,
+    "XGB": 0.804,
+    "LR": 0.831,
+    "KNN": 0.865,
+    "Voting": 0.842,
+    "SpecEn-Moll": 0.896
+  },
+  "bagged_threshold": {
+    "RF": 0.63,
+    "SVM": 0.625,
+    "XGB": 0.82,
+    "LR": 0.5,
+    "KNN": 0.56,
+    "Voting": 0.8,
+    "SpecEn-Moll": 0.75
+  }
+}
